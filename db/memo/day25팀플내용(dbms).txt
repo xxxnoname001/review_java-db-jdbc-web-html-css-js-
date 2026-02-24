@@ -1,0 +1,174 @@
+1팀 주제 : 영화(회원, 영화, 예매)
+
+
+회의록
+요구사항분석 ->  개념적 설계 -> 논리적 설계 -> 물리적 설계 -> 구현
+
+
+회의록
+회의 주제 : 테이블 설계(모델링)
+회의 시간 : 26/2/3 15시~
+
+--------------------------------------------------------------
+<요구사항분석>
+
+회원
+회원번호,이름,전화번호,이메일,아이디, 패스워드
+
+영화
+영화번호,영화제목,장르,상영관,금액
+
+예매
+예매번호,영화번호,회원번호,예매날짜,상영날짜
+
+<기능>
+회원가입(id,pw)		: 회원의 정보를 받아 회원별 식별할 수 있게 등록
+예매			: 로그인을 기반으로 영회를 예매할 수 있다
+예매 조회			: 내가 예매한 예매 내역을 볼 수 있다.
+영화조회			: 예매 할 수 있는 영화를 조회할 수 있다.
+장르 조회			: 장르를 선택하면 해당 영화 목록들이 나온다
+취소			: 예매를 취소한다
+
+회원은 여러번 영화를 볼수 있다
+영화는 여러명의 회원이 필요하다
+예매는 한명의 회원을 가지고 한개의 영화를 필요하다
+
+--------------------------------------------------------------
+<개념적설계>
+
+엔티티
+회원 ,영화 , 예매
+
+회원-> 회원번호(식별자),이름,전화번호,이메일,아이디, 패스워드
+영화-> 영화번호(식별자),영화제목,장르,상영관,금액
+예매-> 영화번호(식별자),영화번호,회원번호,예매날짜,상영날짜
+
+
+--------------------------------------------------------------
+<논리적 설계>
+
+
+
+
+
+
+--------------------------------------------------------------
+<물리적 설계>
+
+회원 member
+회원번호 mem_num      number      pk
+회원ID mem_id      varchar2(100)   not null      
+회원PW mem_pw      varchar2(100)   not null
+이름 mem_name      varchar2(100)   not null
+전화번호 mem_phoneNo   varchar2(100)   
+이메일 mem_email      varchar2(100)   not null
+
+영화 movie      
+영화번호 mv_num      number      pk
+영화제목 mv_title      varchar2(100)   not null
+장르 mv_genre       varchar2(100)   not null
+금액 mv_price      number      not null
+상영관 mv_location    varchar2(100)   not null
+
+예매 Reservation
+예매번호   rev_num      number      pk
+영화번호   mv_num      number      fk,not null
+회원번호   mem_num      number      fk,not null
+예매날짜   rev_reg_date   date      not null
+상영날짜   rev_show_date   date      not null
+
+--------------------------------------------------------------
+<구현>
+
+
+
+
+
+
+
+회의록 : 
+-까다로운건 빼고 최소한의 기능만 간소하게 만들자
+옳소 옳소
+
+-시간이 남고 필요시 기능과 컬럼을 추가해서 보강해보자
+좋습니다.
+
+
+
+영화 tbl_movie      
+영화번호 mv_num      number      pk
+영화제목 mv_title      varchar2(100)   unique,not null
+장르 mv_genre       varchar2(100)   not null
+금액 mv_price      number      not null
+상영관 mv_location    varchar2(100)   not null
+
+
+공포 액션 sf 로맨스 코미디 드라마 
+진격의거인 애니메이션 30000 a관
+매트리스 sf 15000 c관
+체인소맨 애니메이션	15000 b관
+굿 윌 헌팅 드라마	20000
+비포선라이즈 로맨스	20000
+극한직업 코미디	10000
+트루먼쇼 sf	25000
+
+INSERT INTO tbl_movie
+VALUES (SEQ_movie.NEXTVAL, '진격의거인', '애니메이션', 30000, 'a관');
+VALUES (SEQ_movie.NEXTVAL, '매트리스', 'sf', 15000, 'c관');
+VALUES (SEQ_movie.NEXTVAL, '체인소맨', '애니메이션', 15000, 'b관');
+VALUES (SEQ_movie.NEXTVAL, '굿 윌 헌팅', '드라마', 20000, 'c관');
+VALUES (SEQ_movie.NEXTVAL, '비포선라이즈', '로맨스', 20000, 'e관');
+VALUES (SEQ_movie.NEXTVAL, '극한직업', '코미디',10000, 'a관');
+VALUES (SEQ_movie.NEXTVAL, '트루먼쇼', 'sf', 25000, 'e관');
+
+
+sqlplus
+sys as sysdba
+1234
+
+create user kdt1 identified by 1234;
+grant create session, connect,resource to kdt1;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+회원 가입, 로그인, 탈퇴, 수정(이메일,전화번호 수정)
+예매 조회, 예매, 예매취소, 예매수정(날짜변경)
+영화 조회, 장르 조회, 영화 추가 ,삭제
+
+영화 : dto, dao(메소드)
+회원 : dto, dao(메소드)
+예매 : dto, dao(메소드)
+view
+controller
+Main   최종
+
+영화 dto : 성민   회원 가입, 로그인   - 창훈 회원탈퇴, 회원수정
+회원 dto : 해준   예매 조회, 예매    - 창표 예매취소, 예매수정
+예매 dto : 태우   장르 조회, 영화 추가 - 준승  영화조회, 영화삭제    
+view : 준승
+controller : 창표
+Main : 창훈(스트림API)
+
+
+메인 클론 
+   origin -> 팀장(창표)
+개인브랜치 만들기
+   개인브랜치 작업 -> push한다 말 들으면 commit
+   main 이동 -> 원격 pull -> 개인 브랜치로 이동 -> main merge
+   작업 완료 -> commit -> main 개인브랜치 merge -> push
+

@@ -1,0 +1,117 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background-color: gainsboro;
+  text-align: center;
+}
+
+header{
+  background-color: darkgreen;
+  color: white;
+  padding: 20px;
+}
+
+nav{
+  background-color: darkgreen;
+  color: white;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+/* list-style과 list-style-type 차이
+  list-style-type : 마커 종류만 변경
+  list-style : 마커 종류 + 위치 + 이미지 모두 설정 가능
+  list-style : [type] [position] [image]
+  list-style-type : none;
+  list-style-position : 마커위치 inside / outside
+  list-style-image : 마커를 이미지로 교체
+*/
+
+nav li {
+  margin: 10px 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color : white;
+}
+
+main {
+  max-width: 600px;
+  margin: 20px auto;
+  border-radius: 5px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  background-color: white;
+}
+
+main h2{
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid gainsboro;
+}
+
+#add-button{
+  margin-top: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* header{
+  background-color: darkolivegreen;
+    display: flex;
+  flex-direction: column; 
+  align-items: center; 
+}
+h1{
+  margin: 30;
+  font-size: large;
+  color: white;
+  text-align: center;
+}
+ul{
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 40px; 
+}
+li{
+  list-style: none;
+  margin: 30px;
+  padding: 0px;
+}
+a{
+  color: white;
+}
+
+main{
+  margin: 0 auto;
+  width: 600px;
+  border: 2px solid; 
+  border-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+} */

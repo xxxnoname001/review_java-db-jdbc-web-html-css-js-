@@ -1,0 +1,27 @@
+<!--22번 : +defer, async 설명-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>async 스크립트</title>
+</head>
+<body>
+  <p>스크립트 앞 컨텐츠</p>
+  <script>
+    document.addEventListener("DOMContentLoaded", () =>{
+      alert("DOM 준비되었습니다");
+    });
+  </script>
+  <script async src="https://javascript.info/article/script-async-defer/long.js"></script>
+  <script async src="https://javascript.info/article/script-async-defer/small.js"></script>
+  <p>스크립트 뒤 컨텐츠</p>
+</body>
+</html>
+
+<!-- 실행순서는 가변적
+- HTML 파싱이 진행되면서 <p>와 <script> 태그를 만나고 async 스크립트(long.js, small.js)
+  비동기로 다운로드됨
+- 누가 먼저 다운로드를 마치느냐에 따라 실행순서가 달라짐
+- HTML 파싱은 잠깐 멈췄다가 다시 진행됨(script 실행 시점만)
+- DOMContentLoaded는 DOM 파싱이 끝나면 바로 실행되는데 아직 async 스크립트가 실행중이어도 상관없음 -->

@@ -1,0 +1,91 @@
+/* <!-- 21번: 모달창02 css--> */
+* {
+  margin:0;
+  padding: 0;
+}
+
+header{
+  background-color: antiquewhite;
+  height: 20vh;
+  /* vh는 뷰포트를 기준으로 크기가 결정됨
+  20vh는 사용자화면의 20%를 의미한다 */
+  display: flex;
+  /* 자식요소 정렬을 위한 플렉스 컨테이너 설정 */
+  flex-direction: column;
+  /* 자식요소들을 위 -> 아래로 배치 */
+  justify-content: flex-end; 
+  /* 자식요소(nav)를 아래쪽으로 정렬 */
+}
+
+main{
+  background-color: cornflowerblue;
+  height: 60vh;
+}
+
+footer{
+  background-color: lightcoral;
+  height: 20vh;
+}
+
+nav{
+  background-color: lightcyan;
+  height: 25%;
+}
+
+li {
+  list-style-type: none;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+nav li {
+  /* border: 1px solid black; */
+  width: 80px;
+  padding-left : 20px;
+}
+
+.nav-login{
+  cursor: pointer;
+}
+
+/* 모달창 */
+.modal-box{
+  background-color: beige;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  top:0;
+  left: 0;
+}
+
+.login-box{
+  background-color: white;
+  width: 300px;
+  padding: 30px;
+}
+
+.login-form{
+  display: flex;
+  flex-direction: column;
+}
+
+.login-btn-wrap{
+  display: flex;
+  justify-content: flex-end;
+  margin-top : 10px;
+}
+
+.x-box{
+  float : right;
+  font-size: 25px;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}

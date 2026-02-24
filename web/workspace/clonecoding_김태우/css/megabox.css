@@ -1,0 +1,694 @@
+/*css파일*/
+
+* {
+  margin: 0;
+}
+
+
+
+/*======================================================================
+   HEADER
+====================================================================== */
+.header {
+  background: #000;
+  color: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 내부 정렬 */
+.header-inner {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 좌우 영역 */
+.header-left,
+.header-right {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* 메뉴 공통 */
+.top-menu,
+.bottom-menu {
+  display: flex;
+  list-style: none;
+  gap: 18px;
+  font-size: 13px;
+  align-items: center;
+}
+
+.bottom-menu {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* 로고 */
+.logo img {
+  height: 40px;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: #ccc;
+}
+
+.bottom-menu img{
+    width: 100%;
+  height: 100%
+}
+
+
+
+
+
+/*===========================================================================================
+  Main
+============================================================================================*/
+
+main {
+  /* background-color: aliceblue; */
+
+}
+
+/*---------------------------------------------------------------------------------------*/
+/* 백그라운드로 블러처리시 (이미지블럭을 html이 아닌css여기서 처리함) */
+.section01--text-box {
+  display: inline-block;
+}
+
+.section01--top-right {
+  display: inline-block;
+}
+
+/* main-text */
+.main--text-box {
+  height: 60px;
+  background-color: lightgreen;
+  justify-content: center
+}
+
+/*SECTION, ARTICLE*/
+/* .main--section01 {
+
+  height: 790px; */
+  /* background-color: lightsalmon; */
+/* background-color: black;
+} */
+.main--section01 {
+  position: relative;
+  height: 790px;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.6);
+
+}
+
+.main--section01::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../img/sec01back.jpg") center/cover no-repeat;
+  filter: blur(8px);
+  transform: scale(1.1); /* blur 잘림 방지 */
+  z-index: -1;
+}
+
+
+.section01--top {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 110px;
+  padding: 0 20px;
+  /* background-color: blue; */
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+  
+  position: relative; 
+}
+
+/* 박스오피스 */
+.section01--center{
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  color: white;
+  text-decoration: underline;
+transform: translateX(-50%); /* 자신의 너비 절반만 왼쪽으로 이동 */
+  font-size: 20pxs;
+}
+
+/* 더 많은 영화보기+ */
+.section01--top-right {
+  position: absolute;
+  bottom: 0;
+  right: 20px;
+  color: gray;
+  font-size: 15px;
+}
+
+/* article 컨테이너 */
+.section--article-contanier {
+  max-width: 1240px;
+  margin: 0 auto;
+  height: 400px;
+  
+  /* background-color: red; */
+  /* background-color: black; */
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  
+}
+
+/* article */
+.section01--article {
+  width: 20%;
+  height: 360px;
+  /* background-color: white; */
+  /* border: 1px solid black; */
+
+  /* justify-content: center;
+  align-items: center; */
+
+
+
+
+/*도움받은 영역*/
+  position: relative; 
+  height: 300px;
+  font-weight: bold;
+}
+.hover {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0; 
+  background-color: rgba(0, 0, 0, 0.6); 
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0; 
+  transition: opacity 0.3s ease;
+
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 5px;
+
+  pointer-events: none; 
+}
+.section01--article-movie:hover .hover {
+  opacity: 1;
+  pointer-events: auto; 
+}
+/*도움받은 영역*/
+
+
+
+
+
+.section01--article-movie {
+
+  
+  height: 300px;
+  /* background-color: green; */
+  font-weight: bold;
+  position: relative;
+}
+.number{
+  position: absolute;
+  color: white;
+  font-size: 30px;
+  padding-left: 15px;
+  padding-top: 15px;
+}
+
+.section01--article-botton {
+  display: flex;
+  /* background-color: darkblue; */
+  width: 100%;
+  height: 60px;
+  /* background-color :black */
+}
+
+
+/* 보더 선정리가 안됨
+.section01--middle {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 70px;
+
+  
+  display:flex;
+  justify-content:  space-between;
+}
+.four{
+  width: 25%;
+  height: 80%;
+  border-left: 1px solid silver;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+  color: silver;
+}
+#special{
+  border-left: none;
+}
+#unique{
+  border-right: none;
+} */
+ .section01--middle {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 70px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.four {
+  width: 25%;
+  height: 80%;
+  border-right: 1px solid silver;  /* 오른쪽 선 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: silver;
+}
+
+.four:last-child {
+  border-right: none; /* 마지막 블록 오른쪽 선 제거 */
+}
+
+.section01--bommon {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 185px;
+
+  /* background-color: red; */
+}
+.mpve{
+  width:100%;
+  text-align: center;
+  padding-top: 10px;
+  color: silver;
+  font-size: 15px;
+}
+.section01--article-heart {
+  width:30%;
+  height:60%;
+    display: flex;
+  justify-content: center; 
+  align-items: center; 
+border-radius: 10;
+  color: white;
+  border: 0.1px solid white;/*<<<<<<<<<<<<<<<<<<<< soild!!!!!!!!!!!!!!!!!!*/
+  /* background-color: aqua; */
+  border-radius: 10px;
+  margin: 3px;;
+}
+.section01--article-reservation{
+  width:70%;
+  height:60%;
+  /* background-color: cornflowerblue; */
+      display: flex;
+  justify-content: center; 
+  align-items: center; 
+  margin: 3px;;
+border-radius: 10px;
+ border: 0.1px solid aquamarine;
+background-color: aquamarine;
+} 
+
+/*사사사사ㅏ사사사사삿지니니지니니지니진*/
+.section01--article-movie img{
+  width:100%;
+  height:100%;
+  border-radius: 10px;
+}
+/* .section01--article-heart img,
+.section01--article-reservation img{
+  
+    width:100%;
+  height:100%;
+  border-radius: 10px;
+} */
+
+
+
+
+/*---------------------------------------------------------------------------------------*/
+
+/* left: 50%; transform: translate(-50%, -50%); //중앙배치!!!! 이게 킥이였음 */
+/* ↑이거 공부해야함 도움받음 이해할것 */
+
+.main--section02 { 
+    height: 850px;
+    background-color: blue; 
+    position: relative 
+}
+
+
+
+
+
+
+
+ .main--section02-top {
+     height: 600px;
+    margin: 0 auto;
+    background-color: white;
+   }
+
+  .main--section02-topcontent {
+    max-width: 1200px; 
+    margin: 0 auto; 
+    height: 600px;
+    padding: 0 20px;
+    background-color: aqua;
+
+    position: relative; 
+    } 
+
+   .main--section02-sub {
+      position: absolute;
+      margin: 150px;
+      margin-left: -20px;
+
+      width:900px;
+      height:400px;
+      background-color: brown;
+      display:flex;
+
+    }
+   .msleft{
+    width:50%;
+    height:100%;
+    background-color: white;
+    
+   }
+   .mslefttop{
+    width:100%;
+    height:50%;
+    background-color: violet;
+   }
+   .msleftbottom{
+    width:100%;
+    height:50%;
+    background-color: green;
+   }
+   .msright{
+    width:50%;
+    height:100%;
+    background-color: black;
+   }
+
+
+
+   /*사사사사사ㅣ23ㅣ지니지ㅣ니니지ㅣㄴ미ㅓㅏㅗ리ㅏㅁ쟈뎌ㅗ림ㅈ댜ㅗㅓㄹ;ㅐㅣㅈㅁ도ㅑ ㅕ니닌*/
+.msleft img, 
+.mslefttop img, 
+.msrigh img{
+    width:100%;
+  height:100%;
+}
+
+
+   .middleof--purple-white {
+      position: absolute; 
+      top: 600px; /* aqua 높이 지점 */
+      left: 50%; transform: translate(-50%, -50%); /*중앙배치!!!! 이게 킥이였음*/
+      width: 100%; max-width: 1200px;
+      height: 100px;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      /* background-color: blue; */
+   }
+    .middleof--left {
+      width: 30%;
+      height: 100px;
+      background-color: red; 
+      margin-left: -20px;
+    }
+    .middleof--mid {
+      width: 30%;
+      height: 100px;
+      background-color: orange;
+    }
+    .middleof--right { 
+      width: 30%;
+      height: 500px;
+      margin-top: -400px;
+      background-color: yellow;
+     margin-right: -20px; 
+    }
+
+
+  /*사사사사사ㅣ23ㅣ지니지ㅣ니니지ㅣㄴ미ㅓㅏㅗ리ㅏㅁ쟈뎌ㅗ림ㅈ댜ㅗㅓㄹ;ㅐㅣㅈㅁ도ㅑ ㅕ니닌*/
+.middleof--left img, 
+.middleof--mid img, 
+.middleof--right img{
+  width:100%;
+  height:100%;
+}
+
+
+
+
+    .main--section02-bottom {
+      height: 250px;
+      margin: 0 auto;
+      background-color: purple;
+    }
+    .main--section02-bottomcontent {
+      max-width: 1200px; 
+      margin: 0 auto;
+      height: 250px;
+      padding: 0 20px; 
+      /* background-color: chartreuse; */
+      display: flex;
+      justify-items: space-between;
+    }
+    .mb01, .mb02, .mb03, .mb04, .mb05 {
+      width: 15%;
+      height: 50%;
+      margin: auto;
+      background-color: pink;
+    }
+/*사사사사사ㅣ23ㅣ지니지ㅣ니니지ㅣㄴ미ㅓㅏㅗ리ㅏㅁ쟈뎌ㅗ림ㅈ댜ㅗㅓㄹ;ㅐㅣㅈㅁ도ㅑ ㅕ니닌*/
+.mb01 img, .mb02 img, .mb03 img, .mb04 img, .mb05 img{
+  width:100%;
+  height:100%;
+}
+
+/*---------------------------------------------------------------------------------------*/
+
+.main--section03 {
+  width: 100%;
+
+  height: 840px;
+
+  background-color:red;
+}
+
+.culation{
+  max-width: 1200px;
+  width:100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 840px;
+
+  background-color: pink;
+
+  /* position: relative; */
+  display: flex;
+  flex-direction:column;
+  justify-content: center;
+  
+}
+.culationtop{
+  /*position: absolute; */
+  width:1200px;/*<<<<<<<<<<???????이거 왜이럼?*/
+  /* margin-left: -20px;
+  margin-top: 50px; */
+  /* padding: 0 20px; */
+  height: 100px;
+  background-color: black;
+}
+.culationbottom{
+width: 1200px;
+height: 500px;
+
+background-color: grey;
+  display:flex;
+}
+
+
+
+.culationbottomleft{
+  width: 600px;
+height: 500px;
+
+background-color: red;
+
+}
+.culationbottomright{
+width: 600px;
+height: 500px;
+
+background-color: blue;
+  display:flex;
+  flex-direction:column;
+}
+.culrighttop{
+  width: 600px;
+height: 250px;
+
+background-color: green;
+
+}
+.culrightbot{
+  width: 600px;
+height: 250px;
+
+background-color: yellow;
+
+display: flex;
+justify-items: space-between;
+
+}
+.small{
+  width:23%;
+  height:90%;
+  margin: auto;
+  background-color: pink;
+}
+
+/*사사사사사ㅣ23ㅣ지니지ㅣ니니지ㅣㄴ미ㅓㅏㅗ리ㅏㅁ쟈뎌ㅗ림ㅈ댜ㅗㅓㄹ;ㅐㅣㅈㅁ도ㅑ ㅕ니닌*/
+.culationbottomleft img,
+.small img{
+  width:100%;
+  height:100%;
+}
+/*---------------------------------------------------------------------------------------*/
+
+
+
+.main--section04 {
+  max-width: 100%;
+
+  height: 640px;
+
+  background-color: blue;
+
+}
+.sec04-func{
+    max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 640px;
+
+  background-color: yellow;
+
+  
+}
+
+
+.sec04top{
+height: 50%;
+
+background-color: aqua;
+display : flex;
+justify-items: space-between;
+
+}
+.sec04in{}
+.sec04info{
+  width: 15%;
+  height: 30%;
+  background-color: pink;
+  margin: auto;
+}
+.sec04mid{
+height:15%;
+background-color: red;
+}
+.sec04bot{
+height:35%;
+background-color: aqua;
+display : flex;
+justify-items: space-between;
+}
+.sec04if{
+    width: 15%;
+  height: 30%;
+  background-color: pink;
+  margin: auto;
+}
+/*사사사사사ㅣ23ㅣ지니지ㅣ니니지ㅣㄴ미ㅓㅏㅗ리ㅏㅁ쟈뎌ㅗ림ㅈ댜ㅗㅓㄹ;ㅐㅣㅈㅁ도ㅑ ㅕ니닌*/
+.sec04top img,
+.sec04bot img{
+  width:100%;
+  height:100%;
+}
+
+
+
+/*======================================================================
+  SECTION, ARTICLE
+======================================================================*/
+
+footer {
+  height: 440px;
+  background-color: lightcoral;
+}
+
+.footersec{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 100%;
+  background-color: red;
+}
+
+.adv{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  height: 230px;
+
+  background-color: blue;
+}
+
+
+
+/*사사사사사ㅣ23ㅣ지니지ㅣ니니지ㅣㄴ미ㅓㅏㅗ리ㅏㅁ쟈뎌ㅗ림ㅈ댜ㅗㅓㄹ;ㅐㅣㅈㅁ도ㅑ ㅕ니닌*/
+.adv img{
+  width:100%;
+  height:100%;
+}
+
+.footerbottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 210px;
+
+  background-color: yellow;
+}

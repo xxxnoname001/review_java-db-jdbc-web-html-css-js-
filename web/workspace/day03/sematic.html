@@ -1,0 +1,69 @@
+<!-- 7번 : 시맨틱 태그 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>시맨틱태그</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+    /* li, a{
+      border : 1px solid black;
+    } <<<<<<<<<<<<<밑에 ↓ 작성설명전 강사님이 적어준것 이건 밑에꺼 적기시작하며 삭제함*/
+    header, nav, main, section, article, aside, footer{
+      border: 1px solid gray;
+      padding: 16px;
+      margin:8px;
+    }
+    
+    nav ul {
+      list-style-type: none;
+      display: flex;
+    }
+
+    li{
+      /* border: 1px solid black; */
+      margin: 20px;
+    }
+    a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>나의 웹 사이트</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="">홈</a></li>
+      <li><a href="">소개</a></li>
+      <li><a href="">연락처</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>소개섹션</h2>
+      <p>이 섹션은 사이트의 소개입니다</p>
+    </section>
+
+    <article>
+      <h2>블로그 글</h2>
+      <p>독립적인 컨텐츠인 블로그 글입니다</p>
+    </article>
+
+    <aside>
+      <h3>사이드정보</h3>
+      <p>광고영역입니다</p>
+    </aside>
+  </main>
+  <footer>
+    2026년 2월 6일 나의 웹 사이트
+  </footer>
+</body>
+</html>

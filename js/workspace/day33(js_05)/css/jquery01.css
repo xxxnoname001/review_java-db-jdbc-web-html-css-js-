@@ -1,0 +1,12 @@
+/* 1번 : jquery */
+.div-box{
+  width: 100px;
+  height: 100px;
+  background-color: lightgoldenrodyellow;
+  margin: 10px;
+}
+
+main {
+  display: flex;
+}
+
